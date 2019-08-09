@@ -11,3 +11,6 @@ To do this, here is my suggestion:
 * Install Node-RED by following the steps [here](https://nodered.org/docs/getting-started/local). 
 
 I have included the two Python scripts I have used, one [to find the Sales Manual](https://github.com/DSpurway/DIS-IBM-Power-Hybrid-Cloud/blob/master/Sales_Manual_Finder.py) and the other [to read it](https://github.com/DSpurway/DIS-IBM-Power-Hybrid-Cloud/blob/master/Sales_Manual_Product_Lifecycle_Extractor.py). The default location for the scripts would be in the anaconda3/scripts directory, but you will specify the path in Node-RED, so you can put them where you like.
+
+You can then fire up Node-RED and move towards importing my flow. Click on these points to get to importing:
+![](https://user-images.githubusercontent.com/53935437/62792564-783c8080-bac7-11e9-948f-053ff78f87d4.jpg
