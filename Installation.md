@@ -6,6 +6,6 @@ What I did was start with Anaconda, as I found that a great way to be able to ke
 
 To do this, here is my suggestion:
 * Install Anaconda by following the steps [here](https://docs.anaconda.com/anaconda/install/).
-Install Beautiful Soup by following the steps [here](https://anaconda.org/anaconda/beautifulsoup4).
-Install NodeJS by following the steps [here](https://anaconda.org/conda-forge/nodejs).
-Install Node-RED by following the steps [here](https://nodered.org/docs/getting-started/local). 
+* Install Beautiful Soup by following the steps [here](https://anaconda.org/anaconda/beautifulsoup4).
+* Install NodeJS by following the steps [here](https://anaconda.org/conda-forge/nodejs).
+* Install Node-RED by following the steps [here](https://nodered.org/docs/getting-started/local). 
