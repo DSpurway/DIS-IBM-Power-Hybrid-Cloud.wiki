@@ -9,4 +9,10 @@ I decided to get my tool to answer a question I get asked a lot. I was getting a
 The way you answer that question is to find the web page called the "Sales Manual" for that particular IBM Power System, and read the dates from there. You can find the Sales Manuals by searching on the [IBM Offering Information](https://www-01.ibm.com/common/ssi/SearchResult.wss?request_locale=en) site, and it is a lot easier if you know the precise Machine Type and Model number to put into the search. 
 
 The resulting Sales Manual looks like this:
+
 ![](https://user-images.githubusercontent.com/53935437/62787622-02cbb280-babd-11e9-9c97-698c26314c54.png)
+
+Also, for some of IBM Power Systems server, several generations of the same server have the same name, so I need to work through to working with the right one. I use the IBM Watson Assistant dialog to do that.
+
+I have named my Watson Assistant Robert, partly because my son is often called a mini version of me. You can see why here:
+![](https://user-images.githubusercontent.com/53935437/62788164-4377fb80-babe-11e9-8613-c673dc7db8b3.jpg
