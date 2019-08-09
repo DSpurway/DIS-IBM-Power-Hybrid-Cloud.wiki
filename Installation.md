@@ -1,0 +1,11 @@
+# What you need to make this work
+
+In my case, I have used a Docker Container running on an IBM Power System. But, this phase can run on anything that can run NodeJS and Python. One obvious question is why I am not running this all on the IBM Cloud, and the answer to that is that I have chosen to run some Python scripts, and those scripts do make use of libraries, like Beautiful Soup. To be able to be able to take control and install those libraries, I need some kind of instance I can work with, rather than the Node-RED service from the IBM Cloud.
+
+What I did was start with Anaconda, as I found that a great way to be able to keep the inter dependencies in line and keep things simple. Then, add the Beautiful Soup library and NodeJS. Lastly, install Node-RED.
+
+To do this, here is my suggestion:
+* Install Anaconda by following the steps [here](https://docs.anaconda.com/anaconda/install/).
+Install Beautiful Soup by following the steps [here](https://anaconda.org/anaconda/beautifulsoup4).
+Install NodeJS by following the steps [here](https://anaconda.org/conda-forge/nodejs).
+Install Node-RED by following the steps [here](https://nodered.org/docs/getting-started/local). 
