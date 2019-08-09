@@ -15,4 +15,5 @@ The resulting Sales Manual looks like this:
 Also, for some of IBM Power Systems server, several generations of the same server have the same name, so I need to work through to working with the right one. I use the IBM Watson Assistant dialog to do that.
 
 I have named my Watson Assistant Robert, partly because my son is often called a mini version of me. You can see why here:
+
 ![](https://user-images.githubusercontent.com/53935437/62788164-4377fb80-babe-11e9-8613-c673dc7db8b3.jpg)
