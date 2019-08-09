@@ -16,3 +16,11 @@ You can then fire up Node-RED and move towards importing my flow. Click on these
 ![](https://user-images.githubusercontent.com/53935437/62792564-783c8080-bac7-11e9-948f-053ff78f87d4.jpg)
 then follow this process to upload this [flow](https://github.com/DSpurway/DIS-IBM-Power-Hybrid-Cloud/blob/master/Find%20Life%20Cycle%20Dates%20for%20IBM%20Power%20Systems%20Flow.json):
 ![](https://user-images.githubusercontent.com/53935437/62792892-27795780-bac8-11e9-86b7-d25513a47c36.jpg)
+
+Working from a default installation of Node-RED, you will be missing some node types at this point. So, follow this process to install those additional node types:
+![](https://user-images.githubusercontent.com/53935437/62793290-209f1480-bac9-11e9-8047-f5712579b686.jpg)
+then search for this Watson node and install like this:
+![](https://user-images.githubusercontent.com/53935437/62793678-0a458880-baca-11e9-9185-83bdcf4ca0cb.jpg)
+and then follow the same steps to install the right Python node:
+![](https://user-images.githubusercontent.com/53935437/62793889-93f55600-baca-11e9-8acc-2b0d691d89c1.jpg)
+You can see that there are a number of possible nodes to use, but the "pythonshell", while it has not been updated recently, has worked for me.
