@@ -9,4 +9,4 @@ I decided to get my tool to answer a question I get asked a lot. I was getting a
 The way you answer that question is to find the web page called the "Sales Manual" for that particular IBM Power System, and read the dates from there. You can find the Sales Manuals by searching on the [IBM Offering Information](https://www-01.ibm.com/common/ssi/SearchResult.wss?request_locale=en) site, and it is a lot easier if you know the precise Machine Type and Model number to put into the search. 
 
 The resulting Sales Manual looks like this:
-
+![](https://user-images.githubusercontent.com/53935437/62787622-02cbb280-babd-11e9-9c97-698c26314c54.png)
