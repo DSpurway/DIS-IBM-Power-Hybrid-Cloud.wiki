@@ -14,5 +14,5 @@ I have included the two Python scripts I have used, one [to find the Sales Manua
 
 You can then fire up Node-RED and move towards importing my flow. Click on these points to get to importing:
 ![](https://user-images.githubusercontent.com/53935437/62792564-783c8080-bac7-11e9-948f-053ff78f87d4.jpg)
-then
+then follow this process to upload this [flow](https://github.com/DSpurway/DIS-IBM-Power-Hybrid-Cloud/blob/master/Find%20Life%20Cycle%20Dates%20for%20IBM%20Power%20Systems%20Flow.json):
 ![](https://user-images.githubusercontent.com/53935437/62792892-27795780-bac8-11e9-86b7-d25513a47c36.jpg)
