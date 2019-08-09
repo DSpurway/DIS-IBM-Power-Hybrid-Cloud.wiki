@@ -9,3 +9,5 @@ To do this, here is my suggestion:
 * Install Beautiful Soup by following the steps [here](https://anaconda.org/anaconda/beautifulsoup4).
 * Install NodeJS by following the steps [here](https://anaconda.org/conda-forge/nodejs).
 * Install Node-RED by following the steps [here](https://nodered.org/docs/getting-started/local). 
+
+I have included the two Python scripts I have used, one to find the Sales Manual and the other to read it. The default location for the scripts would be in the anaconda3/scripts directory, but you will specify the path in Node-RED, so you can put them where you like.
