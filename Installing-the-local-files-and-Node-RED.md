@@ -24,3 +24,5 @@ then search for this Watson node and install like this:
 and then follow the same steps to install the right Python node:
 ![](https://user-images.githubusercontent.com/53935437/62793889-93f55600-baca-11e9-8acc-2b0d691d89c1.jpg)
 You can see that there are a number of possible nodes to use, but the "pythonshell", while it has not been updated recently, has worked for me.
+
+That should have your Node-RED just about ready to go, but we need the Watson Assistant available to be able to link to it. So, next, follow this link to take you to [Preparing IBM Cloud and Watson Assistant](https://github.com/DSpurway/DIS-IBM-Power-Hybrid-Cloud/wiki/Preparing-IBM-Cloud-and-Watson-Assistant).
