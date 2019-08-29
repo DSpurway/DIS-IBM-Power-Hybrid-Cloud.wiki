@@ -18,4 +18,4 @@ I have named my Watson Assistant Robert, partly because my son is often called a
 
 ![](https://user-images.githubusercontent.com/53935437/62788164-4377fb80-babe-11e9-8613-c673dc7db8b3.jpg)
 
-Right, let us move on to 
+Right, let us move on to [Installing the local files and Node RED](https://github.com/DSpurway/DIS-IBM-Power-Hybrid-Cloud/wiki/Installing-the-local-files-and-Node-RED). Click that link for the next page on this wiki.
